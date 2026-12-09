@@ -18,7 +18,7 @@ cmp.setup({
 		["<C-f>"] = { "scroll_documentation_up", "fallback" },
 		["<C-l>"] = { "snippet_forward", "fallback" },
 		["<C-h>"] = { "snippet_backward", "fallback" },
-		["<C-e>"] = { "hide" },
+		-- ["<C-esc>"] = { "hide" },
 	},
 	appearance = {
 		use_nvim_cmp_as_default = true,

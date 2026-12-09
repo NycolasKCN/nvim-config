@@ -15,6 +15,9 @@ keymap("n", "<Leader>w", "<cmd>w!<CR>", ops) -- Save the current file
 keymap({ "n", "v" }, "k", "gk", { desc = "Up" })
 keymap({ "n", "v" }, "j", "gj", { desc = "Down" })
 
+keymap("i", "<C-e>", "<C-o><C-e>", { desc = "Rolar tela para baixo no modo insert" })
+keymap("i", "<C-y>", "<C-o><C-y>", { desc = "Rolar tela para cima no modo insert" })
+
 keymap({ "n", "v" }, "L", "$", { desc = "Go to end of line" })
 keymap({ "n", "v" }, "H", "0", { desc = "Go to start of line" })
 

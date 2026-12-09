@@ -91,16 +91,16 @@ wk.add({
 		mode = "n",
 	},
 	{
-		"<S-TAB>",
+		"<C-S-Tab>",
 		"<Cmd>BufferLineCyclePrev<CR>",
 		desc = "Prev Buffer",
-		mode = "n",
+		mode = {"n", "i"},
 	},
 	{
-		"<TAB>",
+		"<C-Tab>",
 		"<Cmd>BufferLineCycleNext<CR>",
 		desc = "Next Buffer",
-		mode = "n",
+		mode = {"n", "i"},
 	},
 })
 
